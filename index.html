@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>College Portal</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="dashboard">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="brand">
+          <img src="./images/college logo.jpg" alt="School Logo" class="logo" />
+          <h2>School Portal</h2>
+        </div>
+
+        <div class="profile">
+          <img src="./images/pro pic exam.jpg" alt="Profile" class="avatar" />
+          <div>
+            <p>Jacob Adams</p>
+            <span>Year 2</span>
+          </div>
+        </div>
+
+        <nav>
+          <a href="#" class="nav-item active">
+            <i class="fa-solid fa-bars"></i>
+            Dashboard
+          </a>
+          <a href="#" class="nav-item">
+            <i class="fa-solid fa-chart-line"></i>
+            Results
+          </a>
+          <a href="#" class="nav-item">
+            <i class="fa-regular fa-calendar"></i>
+            Timetable
+          </a>
+          <a href="#" class="nav-item">
+            <i class="fa-solid fa-gear"></i>
+            Settings
+          </a>
+        </nav>
+
+        <div class="logout">
+          <a href="#">
+            <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            Logout
+          </a>
+        </div>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <div class="header">
+          <h1>Fall Semester</h1>
+          <p>
+            Total Average Score: <strong>85%</strong> | Overall Grade:
+            <strong>A</strong>
+          </p>
+        </div>
+
+        <div class="stats">
+          <div class="stat-box">
+            <h3>Courses Taken</h3>
+            <p>5</p>
+          </div>
+          <div class="stat-box">
+            <h3>Average Score</h3>
+            <p>85%</p>
+          </div>
+          <div class="stat-box highlight-green">
+            <h3>Best Subject</h3>
+            <p>Science (95%)</p>
+          </div>
+          <div class="stat-box highlight-red">
+            <h3>Weakest Subject</h3>
+            <p>History (72%)</p>
+          </div>
+        </div>
+
+        <div class="table-container">
+          <div class="table-header">
+            <div>Course Name</div>
+            <div>Score</div>
+            <div>Grade</div>
+            <div>Lecturer's Remark</div>
+            <div>Exam Date</div>
+          </div>
+
+          <div class="table-row">
+            <div>Mathematics</div>
+            <div>92</div>
+            <div><span class="grade a">A</span></div>
+            <div>Excellent understanding of concepts.</div>
+            <div>2025-10-15</div>
+          </div>
+
+          <div class="table-row">
+            <div>Science</div>
+            <div>95</div>
+            <div><span class="grade a">A</span></div>
+            <div>Outstanding performance and lab work.</div>
+            <div>2025-10-14</div>
+          </div>
+
+          <div class="table-row">
+            <div>History</div>
+            <div>72</div>
+            <div><span class="grade c">C</span></div>
+            <div>Needs to focus on key dates and events.</div>
+            <div>2025-10-13</div>
+          </div>
+
+          <div class="table-row">
+            <div>English</div>
+            <div>88</div>
+            <div><span class="grade b">B</span></div>
+            <div>Well-written essays, but work on grammar.</div>
+            <div>2025-10-12</div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
